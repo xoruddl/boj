@@ -10,16 +10,18 @@ public class Main {
         int n = Integer.parseInt(st.nextToken());
         int x = Integer.parseInt(st.nextToken());
 
-        StringBuilder sb = new StringBuilder();
+        List<Integer> arr = new ArrayList<>();
         st = new StringTokenizer(br.readLine());
 
         for (int i = 0; i < n; i++) {
             int num = Integer.parseInt(st.nextToken());
             if (num < x) {
-                sb.append(num).append(" ");
+                arr.add(num);
             }
         }
 
-        System.out.println(sb.toString().trim());
+        for (int i = 0; i < arr.size(); i++) {
+            System.out.print(arr.get(i) + " ");
+        }
     }
 }
